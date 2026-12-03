@@ -1104,5 +1104,5 @@
 
   <include name="snippets/derp.xml" />
   <include name="snippets/lineage.xml" />
-  <include name="snippets/lemonadep.xml" />
+  <include name="snippets/waffle.xml" />
 </manifest>
