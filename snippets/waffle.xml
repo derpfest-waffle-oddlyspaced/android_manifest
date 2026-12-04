@@ -28,6 +28,10 @@
   <remove-project name="android_packages_apps_DerpFestCustomizations" />
   <project path="packages/apps/Settings/DerpFestCustomizations" name="android_packages_apps_DerpFestCustomizations" remote="waffle" />
 
+  <!-- vendor/lineage: DerpFest 17 + TARGET_INCLUDE_FOSSIFY_GALLERY -->
+  <remove-project name="android_vendor_derpfest" />
+  <project path="vendor/lineage" name="android_vendor_derpfest" remote="waffle" />
+
   <!-- Device trees -->
   <project path="device/oneplus/waffle" name="android_device_oneplus_waffle" remote="waffle" clone-depth="1" />
   <project path="device/oneplus/sm8650-common" name="android_device_oneplus_sm8650-common" remote="waffle" clone-depth="1" />
